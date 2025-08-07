@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Crimson Pro", serif;
+  overflow-x: hidden;
+}
+html,
+body {
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+.logo img {
+  height: 60px;
+  margin-left: 100px;
+  margin-top: -18px;
+}
+
+div li {
+  display: flex;
+  justify-content: end;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+  margin-top: -34px;
+  margin-left: 250px;
+}
+nav a {
+  text-decoration: none;
+  margin-left: 10px;
+  font-size: small;
+  color: black;
+  font-weight: 500;
+}
+div i {
+  margin-left: 1150px;
+  margin-top: -300px;
+}
+.content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+}
+video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.video1 {
+  position: relative;
+  overflow: hidden;
+}
+.overlay-text {
+  position: absolute;
+  top: 13%;
+  left: 5%;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  z-index: 10;
+  padding: 10px;
+}
+.cta {
+  text-decoration: underline;
+  color: white;
+  margin-top: 10px;
+}
+.parent1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.image1 {
+  position: relative;
+  text-align: left;
+}
+.image1 img {
+  width: 100%;
+  display: block;
+}
+.text-block {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: black;
+}
+.height1 {
+  height: 630px;
+}
+.cti {
+  color: black;
+}
+.overlay-text1 {
+  top: 1%;
+  position: absolute;
+  color: white;
+  left: 5%;
+}
+.overlay-text2 {
+  top: 1%;
+  position: absolute;
+  color: white;
+  left: 5%;
+}
+.box {
+  border: 1px;
+  height: 600px;
+  width: 1118px;
+  background-color: black;
+  margin: 2%;
+  overflow: hidden;
+}
+.box img{
+  
+  max-width: 80%;
+  height: 300px;
+  margin: 20%;
+  margin-top: 70px;
+  
+}
+.height-align{
+  width: 1118px;
+}
+/* .prada-content {
+color: white;
+margin-top: -150px;
+} */
+.carousel-inner{
+  margin-left: -100px;
+  margin-top: -20px;
+  position: relative;
+  
+}
